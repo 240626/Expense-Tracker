@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Expense Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="card">
+
+    <h2>💰 Expense Tracker</h2>
+
+    <input type="text" id="name" placeholder="Title">
+    <input type="number" id="amount" placeholder="Amount (+ income / - expense)">
+
+    <button onclick="add()">Add</button>
+
+    <div class="stats">
+        <p>Income: <span id="income">0</span></p>
+        <p>Expense: <span id="expense">0</span></p>
+        <p>Balance: <span id="balance">0</span></p>
+    </div>
+
+    <ul id="list"></ul>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
